@@ -325,6 +325,7 @@
   .work-more summary::before { content: "＋ "; }
   .work-more[open] summary::before { content: "－ "; }
   .work-more[open] summary { margin-bottom: 14px; }
+  .work-more p { font-size: 14px; }
   .pill small {
     display: block;
     font-size: 11px;
@@ -335,6 +336,7 @@
   .pill small a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent-soft); }
   .pill small a:hover { border-color: var(--accent); }
   .contact-lead { font-size: 15px; max-width: 40em; margin-bottom: 20px; }
+  .work-note { font-size: 12px; color: var(--muted); line-height: 1.6; margin: 12px 0 0 0; }
   .work-links { display: flex; flex-wrap: wrap; gap: 10px; }
   .work-link {
     display: inline-flex;
@@ -432,7 +434,7 @@
       <p>状況を整理し、より良い形に改善していくことを得意としています。趣味の動画制作では視聴者のコメントやアナリティクスをもとに編集方法を見直し続けており、開発でも同じように「一度作って終わり」ではなく、使いやすさや機能を継続的に改善することを意識しています。</p>
       <p><strong>得意分野：</strong>既存の仕組みを見直し、より使いやすい形へ改善すること。</p>
       <p>専門学校ではWEBアプリケーション開発に特に興味を持ち、実際の開発手法やフレームワークを学ぶ中で、演習を通して成果が形として見える点に魅力を感じてきました。授業で学んだ内容を活かし、授業外でも顔文字辞書アプリの開発に取り組んでいます。</p>
-      <p>直近の目標は、開発中の顔文字辞書アプリ「Flaskozi ω・´」を、胸を張って公開できる完成度まで仕上げることです。長期的には、自分が得意なこと・軸となるものを見つけ、それを中心に据えて働ける仕事に就きたいと考えています。今回のポートフォリオ制作も、自分の軸を探る一歩だと捉えています。</p>
+      <p>直近の目標は、ライブデモを公開している顔文字辞書アプリ「Flaskozi ω・´」を、デザイン・UI/UXの面でも仕上げていくことです。長期的には、自分が得意なこと・軸となるものを見つけ、それを中心に据えて働ける仕事に就きたいと考えています。</p>
     </div>
   </section>
 
@@ -440,7 +442,7 @@
     <div class="wrap">
       <p class="eyebrow">skills</p>
       <h2>スキル紹介</h2>
-      <p style="margin-bottom: 28px;">以下は、これまで制作した4つの作品を通して実際に使用した技術です。習熟度の自己評価ではなく、「どの作品で使ったか」で示しています。作品名をクリックすると、該当の制作物に移動します。</p>
+      <p style="margin-bottom: 28px;">以下は、いずれも個人で制作した4つの作品を通して実際に使用した技術です。習熟度の自己評価ではなく、「どの作品で使ったか」で示しています。作品名をクリックすると、該当の制作物に移動します。</p>
 
 
       <div class="skill-group">
@@ -463,7 +465,7 @@
       </div>
 
       <div class="skill-group">
-        <h3>その他</h3>
+        <h3>ツール・開発手法</h3>
         <div class="pill-row">
           <span class="pill">外部API連携（Open-Meteo）<small>使用: <a href="#work-weather_web">天気検索</a></small></span>
           <span class="pill">Git / GitHub<small>使用: <a href="#work-flaskozi">Flaskozi</a>・<a href="#work-kaomozi_cli">顔文字CLI</a>・<a href="#work-todo_cli">TODO管理</a>・<a href="#work-weather_web">天気検索</a></small></span>
@@ -497,11 +499,11 @@
           <p class="work-role">FRONTEND / WEB · FEATURED</p>
           <h3>Flaskozi ω・´ - 顔文字辞書（Web版）</h3>
           <p class="work-subtitle">Flask × kaomozi（顔文字）+ ω・´ ／ 現在最も力を入れて開発している代表作品</p>
-          <div class="work-meta"><span><b>区分</b> 個人開発</span><span><b>状態</b> ライブデモ公開中・継続開発中</span></div>
+          <div class="work-meta"><span><b>区分</b> 個人開発</span><span><b>期間</b> 2026年6月〜</span><span><b>状態</b> ライブデモ公開中・継続開発中</span></div>
           <div class="work-tech">
             <span>Python</span><span>Flask</span><span>Flask-Limiter</span><span>Werkzeug</span>
           </div>
-          <p class="problem">PCで顔文字を入力する際、スマートフォンの「Simeji」のような辞書アプリが存在しない不便さを解消するために開発。CLI版をFlaskで作り直し、認証・セキュリティ対応を含めて一般公開できる形に仕上げ、ライブデモを公開しています（管理者機能は公開デモでは利用できません）。</p>
+          <p class="problem">PCで顔文字を入力する際、スマートフォンの「Simeji」のような辞書アプリが存在しない不便さを解消するために開発。CLI版をFlaskで作り直し、認証・セキュリティ対応を備えた構成に作り直し、一般ユーザー向けの機能をライブデモとして公開しています（管理者機能は公開デモでは利用できません）。</p>
           <div class="work-shots">
             <figure>
               <a href="images/flaskozi-list.webp" target="_blank" rel="noopener"><img src="images/flaskozi-list.webp" width="884" height="802" loading="lazy" alt="Flaskoziの顔文字一覧・検索画面。検索欄に入力すると結果が別枠でライブ表示される"></a>
@@ -529,21 +531,24 @@
           <details class="work-more">
             <summary>工夫した点・今後の課題を読む</summary>
             <p class="field-label">工夫した点</p>
-            <p>「動けばよい」実装から一歩進め、Zip Slip対策・認可チェックの一貫性・原子的なファイル書き込みなど、実運用を意識したセキュリティ課題を洗い出して対応しました。インターンシップの個別フィードバック面談でZoomの画面共有を通じて見ていただいた際には、機能面は作り込まれており、デザインさえ整えれば通常のWebサイトとして通用する完成度だとの評価をいただきました。</p>
+            <p>「動けばよい」実装から一歩進め、Zip Slip対策・認可チェックの一貫性・原子的なファイル書き込みなど、実運用を意識したセキュリティ課題を洗い出して対応しました。インターンシップ先の担当者の方に、個別フィードバック面談でZoomの画面共有を通じて見ていただいた際には、機能面は作り込まれており、デザインさえ整えれば通常のWebサイトとして通用する完成度だとの評価をいただきました。</p>
             <p class="field-label">今後の課題</p>
-            <p>CSRFトークンによる本格的な対策やSQLiteへの移行、デザイン・UI/UXの細部調整が未着手のため、今後の改善点として残しています。まだ学習段階の個人開発アプリであることを踏まえ、優先度をつけながら順次対応していく予定です。インターンシップの個別フィードバック面談において「挨拶・笑い・反応のようなジャンルで顔文字を検索できると良い」というご意見をいただいたため、ジャンル検索機能の実装を予定しています。また、入力中のテキストを検知して顔文字候補をポップアップ表示するChrome拡張機能を実装し、PC版simejiに近い体験を将来的に目指したいと考えています。</p>
+            <p>CSRFトークンによる本格的な対策、デザイン・UI/UXの細部調整、SQLiteへの移行が未着手です。まだ学習段階の個人開発アプリであることを踏まえ、優先度をつけながら順次対応していく予定です。</p>
+            <p class="field-label">今後の構想（未着手）</p>
+            <p>インターンシップ先の担当者の方から「挨拶・笑い・反応のようなジャンルで顔文字を検索できると良い」というご意見をいただき、ジャンル検索機能の実装を予定しています。また、入力中のテキストを検知して顔文字候補をポップアップ表示するChrome拡張機能で、PC版simejiに近い体験を目指したいと考えています。</p>
           </details>
 
           <div class="work-links">
             <a class="work-link" href="https://kaomozi-web.onrender.com/" target="_blank" rel="noopener">ライブデモを見る</a>
             <a class="work-link work-link-secondary" href="https://github.com/hyuga-22/kaomozi_web" target="_blank" rel="noopener">README・コードを見る</a>
           </div>
+          <p class="work-note">※無料プランのため、しばらくアクセスがないと初回表示に1分ほどかかります。デモでは管理者機能は利用できず、フィードバックの送信内容は確認されません（一時的に保存され、再起動で消えます）。</p>
         </div>
 
         <div class="work" id="work-kaomozi_cli" data-work="kaomozi_cli">
           <p class="work-role">CLI / LOCAL TOOL</p>
           <h3>顔文字辞書（CLI版）</h3>
-          <div class="work-meta"><span><b>区分</b> 個人開発（1年次の課題が発端）</span><span><b>形態</b> ローカル実行のCLIツール</span></div>
+          <div class="work-meta"><span><b>区分</b> 個人開発（1年次の課題が発端）</span><span><b>期間</b> 2024年11月〜</span><span><b>形態</b> ローカル実行のCLIツール</span></div>
           <div class="work-tech">
             <span>Python</span><span>pyperclip</span><span>JSON</span>
           </div>
@@ -558,7 +563,7 @@
             <p class="field-label">工夫した点</p>
             <p>顔文字を編集・削除した際、お気に入り側のデータも自動的に連動して更新されるようにし、自分専用ツールとしての使い勝手を優先しました。データ保存をJSON化し、検索も完全一致・部分一致を切り替えられる方式にするなど、個人用ツールとして日常的に運用しやすい設計を意識しました。</p>
             <p class="field-label">今後の課題</p>
-            <p>簡易チャットボット機能を試作中ですが、現時点では固定応答を返すだけの未実装機能です。エラーハンドリングや自動テストの整備も今後の課題です。</p>
+            <p>エラーハンドリングや自動テストの整備が今後の課題です。</p>
           </details>
 
           <div class="work-links">
@@ -595,7 +600,7 @@
         <div class="work" id="work-weather_web" data-work="weather_web">
           <p class="work-role">API連携</p>
           <h3>天気検索アプリ</h3>
-          <div class="work-meta"><span><b>区分</b> 個人開発</span><span><b>形態</b> Webアプリ（外部API利用）</span></div>
+          <div class="work-meta"><span><b>区分</b> 個人開発</span><span><b>期間</b> 約1週間</span><span><b>形態</b> Webアプリ（外部API利用）</span></div>
           <div class="work-tech">
             <span>Node.js</span><span>Express</span><span>EJS</span><span>Open-Meteo API</span>
           </div>
@@ -626,7 +631,6 @@
     <div class="wrap">
       <p class="eyebrow">contact</p>
       <h2>連絡先</h2>
-      <p class="contact-lead">インターンシップ・採用に関するご連絡や、作品へのご感想・ご意見は、下記までお気軽にご連絡ください。</p>
       <ul class="contact-list">
         <li>
           <span class="contact-label">Mail</span>
@@ -640,7 +644,7 @@
     </div>
   </section>
 
-  <footer>portfolio — 最終更新: 2026年11月</footer>
+  <footer>portfolio — 最終更新: 2026年11月<br>このサイトでは、アクセス状況の把握にGoogleアナリティクスを使用しています。</footer>
 
 
   <script>
