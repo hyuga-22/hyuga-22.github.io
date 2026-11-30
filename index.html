@@ -418,7 +418,7 @@
       <p class="eyebrow">whoami</p>
       <h1>會田彪冴のポートフォリオ</h1>
       <p class="hero-subtitle">Web Developer Portfolio</p>
-      <p class="tagline">状況を整理し、より良い形に改善し続けることを大切にしています。授業外でFlask製の顔文字辞書アプリ「Flaskozi ω・´」の開発に取り組みながら、使いやすさや機能を継続的に見直すことを意識してきました。</p>
+      <p class="tagline">Pythonを中心に、CLIツールからWebアプリまで作っています。代表作は、顔文字辞書「Flaskozi ω・´」（Flask製）。CLIツールから作り直し、ライブデモを公開しています。</p>
       <div class="tag-row">
         <span class="tag">専門学校 3年</span>
         <span class="tag">WEBアプリケーション開発</span>
@@ -432,9 +432,8 @@
       <p class="eyebrow">about</p>
       <h2>自己紹介</h2>
       <p>状況を整理し、より良い形に改善していくことを得意としています。趣味の動画制作では視聴者のコメントやアナリティクスをもとに編集方法を見直し続けており、開発でも同じように「一度作って終わり」ではなく、使いやすさや機能を継続的に改善することを意識しています。</p>
-      <p><strong>得意分野：</strong>既存の仕組みを見直し、より使いやすい形へ改善すること。</p>
       <p>専門学校ではWEBアプリケーション開発に特に興味を持ち、実際の開発手法やフレームワークを学ぶ中で、演習を通して成果が形として見える点に魅力を感じてきました。授業で学んだ内容を活かし、授業外でも顔文字辞書アプリの開発に取り組んでいます。</p>
-      <p>直近の目標は、ライブデモを公開している顔文字辞書アプリ「Flaskozi ω・´」を、デザイン・UI/UXの面でも仕上げていくことです。長期的には、自分が得意なこと・軸となるものを見つけ、それを中心に据えて働ける仕事に就きたいと考えています。</p>
+      <p>直近の目標は、ライブデモを公開している顔文字辞書アプリ「Flaskozi ω・´」を、デザイン・UI/UXの面でも仕上げていくことです。長期的には、使う人のフィードバックや、自分で実際に触ってみた気づきをもとに、より良くできることを形にしていける仕事に就きたいと考えています。</p>
     </div>
   </section>
 
@@ -496,12 +495,12 @@
       <div class="timeline">
 
         <div class="work" id="work-flaskozi" data-work="flaskozi">
-          <p class="work-role">FRONTEND / WEB · FEATURED</p>
+          <p class="work-role">WEB APPLICATION · FEATURED</p>
           <h3>Flaskozi ω・´ - 顔文字辞書（Web版）</h3>
           <p class="work-subtitle">Flask × kaomozi（顔文字）+ ω・´ ／ 現在最も力を入れて開発している代表作品</p>
           <div class="work-meta"><span><b>区分</b> 個人開発</span><span><b>期間</b> 2026年6月〜</span><span><b>状態</b> ライブデモ公開中・継続開発中</span></div>
           <div class="work-tech">
-            <span>Python</span><span>Flask</span><span>Flask-Limiter</span><span>Werkzeug</span>
+            <span>Python</span><span>Flask</span><span>Jinja2</span><span>HTML / CSS</span><span>JavaScript</span><span>Flask-Limiter</span><span>Werkzeug</span>
           </div>
           <p class="problem">PCで顔文字を入力する際、スマートフォンの「Simeji」のような辞書アプリが存在しない不便さを解消するために開発。CLI版をFlaskで作り直し、認証・セキュリティ対応を備えた構成に作り直し、一般ユーザー向けの機能をライブデモとして公開しています（管理者機能は公開デモでは利用できません）。</p>
           <div class="work-shots">
@@ -519,12 +518,12 @@
             </figure>
             <figure>
               <a href="images/flaskozi-admin-restore.webp" target="_blank" rel="noopener"><img src="images/flaskozi-admin-restore.webp" width="862" height="600" loading="lazy" alt="Flaskoziのデータ復元画面。ZIP選択、復元項目の選択、パスコード入力"></a>
-              <figcaption>バックアップ復元<br>（デモでは利用不可）</figcaption>
+              <figcaption>管理者の復元（ZIP）<br>（デモでは利用不可）</figcaption>
             </figure>
           </div>
           <p class="field-label">主な機能</p>
           <ul>
-            <li>顔文字の検索・コピー・ローカルお気に入り管理（ログイン不要）</li>
+            <li>顔文字の検索・コピー・ローカルお気に入り管理（ログイン不要。お気に入りのバックアップ／復元（JSON）も、デモで利用可）</li>
             <li>管理者による顔文字の登録・編集・削除、データのバックアップ／復元</li>
             <li>Zip Slip対策、認可チェック、ブルートフォース対策などのセキュリティ対応（自動テストによる網羅的な検証は未実施）</li>
           </ul>
@@ -574,7 +573,7 @@
         <div class="work" id="work-todo_cli" data-work="todo_cli">
           <p class="work-role">BACKEND / DATABASE</p>
           <h3>TODO管理CLI</h3>
-          <div class="work-meta"><span><b>区分</b> 授業課題（1年次）を見直し</span><span><b>形態</b> MySQLを使うCLIアプリ</span></div>
+          <div class="work-meta"><span><b>区分</b> 授業課題（1年次）を見直し</span><span><b>期間</b> 2024年11月頃〜</span><span><b>形態</b> MySQLを使うCLIアプリ</span></div>
           <div class="work-tech">
             <span>Python</span><span>MySQL</span><span>python-dotenv</span>
           </div>
@@ -598,7 +597,7 @@
         </div>
 
         <div class="work" id="work-weather_web" data-work="weather_web">
-          <p class="work-role">API連携</p>
+          <p class="work-role">WEB / API INTEGRATION</p>
           <h3>天気検索アプリ</h3>
           <div class="work-meta"><span><b>区分</b> 個人開発</span><span><b>期間</b> 約1週間</span><span><b>形態</b> Webアプリ（外部API利用）</span></div>
           <div class="work-tech">
@@ -631,6 +630,7 @@
     <div class="wrap">
       <p class="eyebrow">contact</p>
       <h2>連絡先</h2>
+      <p class="contact-lead">インターンシップ・採用に関するご連絡や、作品へのご感想・ご意見は、下記までお気軽にご連絡ください。</p>
       <ul class="contact-list">
         <li>
           <span class="contact-label">Mail</span>
