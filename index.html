@@ -270,6 +270,25 @@
     padding: 4px 10px;
     border-radius: 4px;
   }
+  .work-demo {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    margin: 0 0 20px 0;
+  }
+  .work-demo figure { margin: 0; flex: 0 0 auto; max-width: 360px; }
+  .work-demo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+  }
+  .work-demo figcaption { font-size: 12px; color: var(--muted); line-height: 1.5; margin-top: 6px; }
+  .work-demo-steps { font-size: 14px; color: var(--muted); }
+  .work-demo-steps .field-label { margin-bottom: 8px; }
+  .work-demo-steps ol { margin: 0; padding-left: 20px; }
+  .work-demo-steps li { margin-bottom: 8px; }
   .work-shots {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
@@ -402,6 +421,7 @@
     .work { padding: 22px 18px 18px; }
     .timeline { padding-left: 24px; }
     .work::before { left: -24px; }
+    .work-demo { flex-direction: column; gap: 14px; }
     .work-shots { grid-template-columns: repeat(2, 1fr); }
     .work-shots img { height: 120px; }
   }
@@ -503,6 +523,24 @@
             <span>Python</span><span>Flask</span><span>Jinja2</span><span>HTML / CSS</span><span>JavaScript</span><span>Flask-Limiter</span><span>Werkzeug</span>
           </div>
           <p class="problem">PCで顔文字を入力する際、スマートフォンの「Simeji」のような辞書アプリが存在しない不便さを解消するために開発。CLI版をFlaskで作り直し、認証・セキュリティ対応を備えた構成に作り直し、一般ユーザー向けの機能をライブデモとして公開しています（管理者機能は公開デモでは利用できません）。</p>
+          <div class="work-demo">
+            <figure>
+              <picture>
+                <source media="(prefers-reduced-motion: reduce)" srcset="images/flaskozi-demo-poster.webp">
+                <img src="images/flaskozi-demo.gif" width="360" height="469" loading="lazy" alt="Flaskoziの操作の流れ。検索欄に入力して顔文字を絞り込み、コピーし、お気に入りに追加して、お気に入り画面の検索欄に貼り付けて確認する">
+              </picture>
+              <figcaption>操作の流れ（公開デモで利用可）</figcaption>
+            </figure>
+            <div class="work-demo-steps">
+              <p class="field-label">操作の流れ</p>
+              <ol>
+                <li>検索欄に入力すると、入力に合わせて一覧が絞り込まれます</li>
+                <li>「コピー」を押すと、顔文字がクリップボードに入ります</li>
+                <li>「お気に入り」を押すと、このブラウザに保存されます</li>
+                <li>お気に入り画面の検索欄に貼り付けて、コピーした顔文字を確認しています</li>
+              </ol>
+            </div>
+          </div>
           <div class="work-shots">
             <figure>
               <a href="images/flaskozi-list.webp" target="_blank" rel="noopener"><img src="images/flaskozi-list.webp" width="884" height="802" loading="lazy" alt="Flaskoziの顔文字一覧・検索画面。検索欄に入力すると結果が別枠でライブ表示される"></a>
