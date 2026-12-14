@@ -317,6 +317,11 @@
     line-height: 1.5;
     margin-top: 6px;
   }
+  .shots-note { font-size: 12px; color: var(--muted); margin: -12px 0 20px 0; }
+  .work-single { margin: 0 0 20px 0; max-width: 420px; }
+  .work-single a { display: block; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--bg); }
+  .work-single img { display: block; width: 100%; height: auto; }
+  .work-single figcaption { font-size: 12px; color: var(--muted); line-height: 1.5; margin-top: 6px; }
   .work-meta {
     display: flex;
     flex-wrap: wrap;
@@ -555,6 +560,7 @@
               <figcaption>管理者の復元（ZIP）<br>（デモでは利用不可）</figcaption>
             </figure>
           </div>
+          <p class="shots-note">画像をクリックすると拡大します。</p>
           <p class="field-label">主な機能</p>
           <ul>
             <li>顔文字の検索・コピー・ローカルお気に入り管理（ログイン不要。お気に入りのバックアップ／復元（JSON）も、デモで利用可）</li>
@@ -638,6 +644,10 @@
             <span>Node.js</span><span>Express</span><span>EJS</span><span>Open-Meteo API</span>
           </div>
           <p class="problem">気象庁のサイトやテレビをわざわざ確認するのが面倒な時に、地域名を入力するだけで手軽に天気予報や気温を確認できるツールとして開発しました。</p>
+          <figure class="work-single">
+            <a href="images/weather-forecast.webp" target="_blank" rel="noopener"><img src="images/weather-forecast.webp" width="1000" height="1248" loading="lazy" alt="天気検索アプリの画面。天気予報モードで「越谷市」を5日分検索した結果の表"></a>
+            <figcaption>天気予報モードの検索結果（クリックで拡大）</figcaption>
+          </figure>
           <p class="field-label">主な機能</p>
           <ul>
             <li>地域名から緯度経度への自動変換（表記ゆれにも対応）</li>
